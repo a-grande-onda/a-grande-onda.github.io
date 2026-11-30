@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+      <meta property="og:site_name" content="A Grande Onda">
+    <meta property="og:title" content="Novembro 2026" />
+    <meta property="og:description" content="Altos e baixos da vida com A Grande Onda." />
+    <meta property="og:image" itemprop="image" content="https://a-grande-onda.github.io/Imagens/banner1200x630.jpg" />
+    <meta property="og:type" content="https://a-grande-onda.blog.br/" />
+
+
+    <title>Novembro 2026</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body, html {
+            min-height: 100vh; 
+            margin: 0;
+            display: flex;
+            justify-content: center; 
+            align-items: flex-start;     
+            background-color: #f0f0f0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.7;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 750px;
+            padding: 40px 50px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            text-align: left;
+            margin: 40px auto;
+            /* Garante que os elementos flex internos respeitem o alinhamento central */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Garante que os parágrafos ocupem a largura total do container */
+        p {
+            width: 100%;
+            margin-bottom: 20px;
+            color: #333;
+            font-size: 1.1rem;
+        }
+
+        h1, h3 {
+            text-align: center;
+        }
+
+        h1 {
+            color: #1a1a1a;
+            margin-bottom: 10px;
+            font-size: 2.5rem;
+            line-height: 1.2;
+        }
+
+        h3 {
+            font-weight: normal;
+            color: #666;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+            font-size: 1.2rem;
+            width: 100%;
+        }
+
+        /* CENTRALIZAÇÃO DO TÍTULO DA TABELA E DA TABELA */
+        h2 {
+            text-align: center; 
+            margin-top: 40px;
+            color: #222;
+        }
+
+        table {
+            margin: 20px auto; 
+            border-collapse: collapse;
+            width: 100%;
+            max-width: 500px; 
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f8f8f8;
+        }
+
+        ul {
+            margin-bottom: 25px;
+            width: 100%;
+        }
+
+        li {
+            margin-bottom: 10px;
+            color: #222;
+        }
+
+        li p {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        /* --- ESTILOS PARA O VÍDEO RESPONSIVO --- */
+        .video-container {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%; /* Proporção 16:9 */
+            height: 0;
+            overflow: hidden;
+            margin-top: 10px;
+            margin-bottom: 25px;
+            border-radius: 6px; /* Leve arredondamento para combinar com o layout */
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+         /* --- BOTÃO DE CONTATO POR E-MAIL --- */
+        .btn-email {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px; /* Espaço entre o ícone e o texto */
+            padding: 12px 28px;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: 0.3s;
+            background-color: #5c8ab3;
+            color: #fff;
+            border: 2px solid #5c8ab3;
+            cursor: pointer;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            box-shadow: 0 4px 10px rgba(92, 138, 179, 0.2);
+        }
+
+        .btn-email:hover {
+            background-color: #4a7296;
+            border-color: #4a7296;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(92, 138, 179, 0.3);
+        }
+
+        .btn-email svg {
+            fill: currentColor;
+            width: 20px;
+            height: 20px;
+        }
+
+        /* --- BOTÃO RETORNAR (Estilo SITEFELIPE) --- */
+        .btn-retornar {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px 24px;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 0.95rem;
+            text-decoration: none;
+            transition: 0.3s;
+            background: transparent;
+            border: 2px solid #5c8ab3;
+            color: #5c8ab3;
+            cursor: pointer;
+            margin-top: 25px;
+            margin-bottom: 10px;
+        }
+
+        .btn-retornar:hover {
+            background: #5c8ab3;
+            color: #fff;
+            text-decoration: none;
+        }
+
+        /* Ajustes Responsivos para Mobile */
+        @media (max-width: 600px) {
+            .container {
+                width: 95%;
+                padding: 25px 20px;
+                margin: 20px auto;
+            }
+            
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            h3 {
+                font-size: 1rem;
+                padding-bottom: 15px;
+            }
+
+            p {
+                font-size: 1rem;
+            }
+
+            table {
+                width: 100%; 
+            }
+
+            .btn-retornar {
+                padding: 8px 20px;
+                font-size: 0.85rem;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Novembro 2026</h1>
+        <h3>31/11/2026 Diário</h3>
+
+<p>Novembro, o que aconteceu neste mês morno mas levemente acima da média... Nota 7/10</p>
+
+<p>No blog foram 22 entradas, muitas e com pouco conteúdo. No geral postei e consegui alguns leitores vindos pelo Lerama e outros agregadores de websites e blogs em que me cadastrei. Foi um ano focado em 2027, resolvi iniciar meus preparativos de metas e objetivos para o ano que vem agora em novembro ao invés de janeiro como todos fazem e desistem de tudo 15 dias depois. Acredito que iniciar 2 meses antes me antecipa um pouco as possibilidades e não me coloca em um cenário de urgência como todos fazem com metas pós virada do ano. Afinal, todo dia é o início de um novo ciclo, e eu decidi iniciar por novembro.</p>
+
+<p>Neste mês chegaram dois produtos que comprei e acho que fiz escolhas certeiras:</p>
+
+<p>A mochila Wolf Attack Wolverine, preta de X-PAC. Uma boa mochila, certamente mais leve que minha Gray Man que peguei em 2023, e bem mais confortável, embora menor. Cara, porém entrega o que promete muito bem.</p>
+
+<p>E o meu laptop de uso de trabalho, Lenovo Ideapad Slim 3X, com processador Snapdragon X, 16GB de RAM e 1TB de SSD. Um bom aparelho para se usar na escola, e atualmente estou digitando este texto nele. O único porém é que como ele é ARM alguns drivers de impressora não funcionam nele. Mas há como contornar isto mandando por e-mail e abrindo em um Chromebook da escola para imprimir.</p>
+
+<p>Só tive problemas com impressoras e alguns jogos (StarCraft) que não rodam em ARM nativamente. Fora isso, é um ótimo aparelho, ele é fraco, mas me deixando abrir 30 abas de navegador, Office, um Gemini Notebook em paralelo com música... é só isso que preciso, não uso softwares pesados externos exceto o Office, que consigo substituir por um Google Docs em 99% dos casos para documentos de menos de 10 páginas.</p>
+
+<p>Nos jogos, voltei a jogar o Zachtronics Solitaire Collection agora no novo notebook do trabalho. Incrivelmente jogar jogo de paciência não me faz ser mal visto pelas pessoas ao redor. Agora mete um GTA 5 pra jogar no trabalho e eu realmente não teria aprovação. Jogos de paciência passam despercebidos porque para muitos são jogos de carta e não videogames.</p>
+
+<p>Também comprei o StarCraft Remaster para jogar em alta resolução em monitores grandes. É um bom jogo e estou terminando a primeira campanha agora, faltam 5 campanhas com cerca de 10 fases cada. Pretendo terminar o modo single player, já que o multiplayer de jogos RTS é sempre um desafio muito além do que consigo jogar.</p>
+
+<p>Hoje, dia 30, abre a semana em que meus estudantes não estão mais na escola porque anteciparam as férias, então só preciso escrever os relatórios deles e terei 2 semanas livres até o conselho de classe final e as férias a partir de 19 de dezembro.</p>
+
+<p>No mais, foi um mês morno sem grandes descobertas. Tentei achar penpals no Reddit, ato falho, as pessoas recebem o e-mail mas não mandam nada. Tá complicado achar penpals pelo Reddit, vou tentar em outros locais da internet, quem sabe até mover para cartas físicas novamente em 2027, talvez... O que me complica é ir nos correios enviar essas cartas e pagar por isto. O e-mail é muito mais prático.</p>
+
+<p>Ah, uma novidade, me inscrevi em duas pós-graduações EAD na UNINTER novamente, psicopedagogia institucional e transtorno do espectro autista. Agora tenho com o que me ocupar por uns 7 meses. Acredito que por volta de julho do ano que vem termino as duas pós. E quero começar a licenciatura em Matemática depois pela Uninter mesmo. Espero que eu consiga dar conta disso ano que vem.</p>
+
+<p>Em relação ao concurso que fiz para professor municipal em Matinhos, fiquei em 31º lugar. Como eu acho que eles chamarão pelo menos 70 pessoas, estou dentro da linha de corte. Agora só acompanho as chamadas do RH e editais que me convoquem para levar documentação e iniciar como funcionário público do município. Mas pode levar 2 anos ou mais pois é cadastro de reserva, então enquanto isso ainda trabalho para o governo do estado.</p>
+
+<p>E fiz algumas reformas no meu site pessoal, adicionei textos descritivos dos meus hobbies, e comecei a escrever meu jardim digital. Espero ter umas 15 entradas no meu jardim digital até meu aniversário em fevereiro. É um projeto lento, são textos longos e vou tentar fazê-los o mais interativos possível, com links, imagens e vídeos, interconectados.</p>
+
+<p>O lado negativo de novembro foi o cansaço. Venho reclamando disso há tempo, mas trabalhar 50 horas semanais deixa pouco tempo livre e praticamente todo ele uso para dormir. Só aproveito os finais de semana. Há, claro, o incremento salarial, mas não sei se compensa tanto mil reais a mais no seu salário por 2 horas a mais de trabalho todo dia. É algo a se pensar. Mas o meu problema não era só esse, meus exames de vitamina D e B12 deram muito baixos e agora estou tomando remédios e injeções aqui para voltar a um estado normal. O cansaço também é causado pela falta destas vitaminas. Mas em uns 3 meses será resolvido com estes remédios.</p>
+
+<a href="/index.html" class="btn-retornar">Voltar para o Início</a>
+<!-- Botão de E-mail com ícone SVG centralizado -->
+        <a href="mailto:felipefelicio@gmail.com" class="btn-email">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+            </svg>
+            Comente me enviando um email
+        </a>
+                <!-- begin www.htmlcommentbox.com -->
+        <div id="HCB_comment_box"><a href="http://www.htmlcommentbox.com">Comment Box</a> is loading comments...</div>
+        <link rel="stylesheet" type="text/css" href="https://www.htmlcommentbox.com/static/skins/bootstrap/twitter-bootstrap.css?v=0" />
+        <script type="text/javascript" id="hcb"> /*<!--*/ if(!window.hcb_user){hcb_user={};} (function(){var s=document.createElement("script"), l=hcb_user.PAGE || (""+window.location).replace(/'/g,"%27"), h="https://www.htmlcommentbox.com";s.setAttribute("type","text/javascript");s.setAttribute("src", h+"/jread?page="+encodeURIComponent(l).replace("+","%2B")+"&mod=%241%24wq1rdBcg%24s.iwmvDuUJUevvraDre.z."+"&opts=16798&num=10&ts=1785275505711");if (typeof s!="undefined") document.getElementsByTagName("head")[0].appendChild(s);})(); /*-->*/ </script>
+        <!-- end www.htmlcommentbox.com -->
+
+    </div>
+</body>
+</html>
