@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+      <meta property="og:site_name" content="A Grande Onda">
+    <meta property="og:title" content="Platinas em Games" />
+    <meta property="og:description" content="Altos e baixos da vida com A Grande Onda." />
+    <meta property="og:image" itemprop="image" content="https://a-grande-onda.github.io/Imagens/banner1200x630.jpg" />
+    <meta property="og:type" content="https://a-grande-onda.blog.br/" />
+
+
+    <title>Platinas em Games</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body, html {
+            min-height: 100vh; 
+            margin: 0;
+            display: flex;
+            justify-content: center; 
+            align-items: flex-start;     
+            background-color: #f0f0f0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.7;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 750px;
+            padding: 40px 50px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            text-align: left;
+            margin: 40px auto;
+            /* Garante que os elementos flex internos respeitem o alinhamento central */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Garante que os parágrafos ocupem a largura total do container */
+        p {
+            width: 100%;
+            margin-bottom: 20px;
+            color: #333;
+            font-size: 1.1rem;
+        }
+
+        h1, h3 {
+            text-align: center;
+        }
+
+        h1 {
+            color: #1a1a1a;
+            margin-bottom: 10px;
+            font-size: 2.5rem;
+            line-height: 1.2;
+        }
+
+        h3 {
+            font-weight: normal;
+            color: #666;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+            font-size: 1.2rem;
+            width: 100%;
+        }
+
+        /* CENTRALIZAÇÃO DO TÍTULO DA TABELA E DA TABELA */
+        h2 {
+            text-align: center; 
+            margin-top: 40px;
+            color: #222;
+        }
+
+        table {
+            margin: 20px auto; 
+            border-collapse: collapse;
+            width: 100%;
+            max-width: 500px; 
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f8f8f8;
+        }
+
+        ul {
+            margin-bottom: 25px;
+            width: 100%;
+        }
+
+        li {
+            margin-bottom: 10px;
+            color: #222;
+        }
+
+        li p {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        /* --- ESTILOS PARA O VÍDEO RESPONSIVO --- */
+        .video-container {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%; /* Proporção 16:9 */
+            height: 0;
+            overflow: hidden;
+            margin-top: 10px;
+            margin-bottom: 25px;
+            border-radius: 6px; /* Leve arredondamento para combinar com o layout */
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+         /* --- BOTÃO DE CONTATO POR E-MAIL --- */
+        .btn-email {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px; /* Espaço entre o ícone e o texto */
+            padding: 12px 28px;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: 0.3s;
+            background-color: #5c8ab3;
+            color: #fff;
+            border: 2px solid #5c8ab3;
+            cursor: pointer;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            box-shadow: 0 4px 10px rgba(92, 138, 179, 0.2);
+        }
+
+        .btn-email:hover {
+            background-color: #4a7296;
+            border-color: #4a7296;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(92, 138, 179, 0.3);
+        }
+
+        .btn-email svg {
+            fill: currentColor;
+            width: 20px;
+            height: 20px;
+        }
+
+        /* --- BOTÃO RETORNAR (Estilo SITEFELIPE) --- */
+        .btn-retornar {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px 24px;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 0.95rem;
+            text-decoration: none;
+            transition: 0.3s;
+            background: transparent;
+            border: 2px solid #5c8ab3;
+            color: #5c8ab3;
+            cursor: pointer;
+            margin-top: 25px;
+            margin-bottom: 10px;
+        }
+
+        .btn-retornar:hover {
+            background: #5c8ab3;
+            color: #fff;
+            text-decoration: none;
+        }
+
+        /* Ajustes Responsivos para Mobile */
+        @media (max-width: 600px) {
+            .container {
+                width: 95%;
+                padding: 25px 20px;
+                margin: 20px auto;
+            }
+            
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            h3 {
+                font-size: 1rem;
+                padding-bottom: 15px;
+            }
+
+            p {
+                font-size: 1rem;
+            }
+
+            table {
+                width: 100%; 
+            }
+
+            .btn-retornar {
+                padding: 8px 20px;
+                font-size: 0.85rem;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Platinas em Games</h1>
+        <h3>03/12/2026 Lugares</h3>
+
+<p>Platinar, fazer 1000G ou pegar todas as conquistas... Uma atividade que pode ser interessante mas que acredito ser na maioria das vezes repetitiva. É sim muito interessante fazer tudo que o jogo te oferece como desafios. Mas nem todo jogo merece seu esforço na aquisição de todas as conquistas.</p>
+
+<p>Eu tenho várias platinas em jogos fáceis, jogos curtos em que a platina leva menos de 20 horas, com um esforço mínimo. É aquela coisa, você termina o jogo e ainda faltam 4 ou 5 conquistas... pego um guia para o que falta e vou atrás.</p>
+
+<p>Muitas platinas não funcionam nesse compasso. Requerem horas para realizar uma conquista pequena. E algumas delas são só conquistas que não adicionam nada na sua experiência com o jogo, são conteúdos no estilo "Matar X inimigos da forma Y", "Consiga X dinheiro", "Compre todos os itens do jogo", "termine o jogo sem morrer"... e as piores delas, speedruns. Jogo com conquista de speedrun sai fora do meu radar automaticamente. Um exemplo é o Hollow Knight, jogo que há 3 speedruns, sendo uma em fazer 100% do jogo em menos de 20h. Isto é surreal.</p>
+
+<p>Eu até acho alguns jogos com exploração do cenário e coletar por exemplo todos os tipos de caças possíveis bem interessantes. Mas existem alguns problemas com conquistas que só podem ser realizadas online, em servidores que vão deixar de existir a qualquer hora. E as piores para mim são as conquistas perdíveis "missable", que se você não realiza a conquista em um intervalo específico no jogo as possibilidades se fecham e você não conseguirá nunca mais naquele gameplay recuperar aquela ação.</p>
+
+<p>Este último caso que citei te obriga a jogar 100% do jogo com guia para não perder estes momentos-chave. Ou rejogar o jogo inteiro com um guia. Mas considerando que um jogo médio hoje dura de 30 a 50 horas, refazer tudo isso com um guia, é trabalho e não diversão, ao meu ver.</p>
+
+<p>Gosto de platinas em que quase tudo é liberado no modo história, em que os desafios são liberados sem muita dificuldade. Ao final do jogo ficam faltando menos de 10 conquistas mais difíceis e é só ir atrás delas caso deseje. É um desafio e não um martírio em ficar calculando milimetricamente o que fazer, dominando os jogos para speedruns e cuidando de cada decisão para não perder um "missable".</p>
+
+<p>E hoje gosto de fazer todas as conquistas quando o jogo me interessa, mas nunca que eu jogaria um jogo do início ao fim focado em conquistá-las com um guia que me explica cada detalhe do jogo em meu primeiro gameplay. Para mim isso não é jogar, mas sim seguir um roteiro. Mas como cada pessoa joga de um jeito, não posso desaprovar. É só uma forma que não acredito ser a ideal focada em exploração pessoal e desenvolvimento da história. Saber todas as possibilidades de uma escolha antes dela ocorrer é algo que para mim invalida a proposta de um jogo. E há quem jogue colado em um guia já com suas decisões tomadas por alguém que dissecou o jogo em um manual.</p>
+
+<p>Afinal de contas, conquistar para quê? É uma conquista digital pessoal sem nenhum valor no mundo real. Ela não te beneficia em nada, é só a prova que você jogou bem aquele jogo. E a relevância disso é ínfima.</p>
+
+<p>Eu vejo as conquistas como desafios pessoais, são interessantes até o ponto em que obtê-las não se transforma de uma atividade de diversão em uma atividade de trabalho. A partir do momento em que algo se torna insustentável, não há por que esquentar a cabeça com um troféu digital. É perda de tempo real de vida ficar mais 30 horas jogando para pegar um emblema a mais em seu perfil.</p>
+
+<a href="/index.html" class="btn-retornar">Voltar para o Início</a>
+<!-- Botão de E-mail com ícone SVG centralizado -->
+        <a href="mailto:felipefelicio@gmail.com" class="btn-email">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+            </svg>
+            Comente me enviando um email
+        </a>
+                <!-- begin www.htmlcommentbox.com -->
+        <div id="HCB_comment_box"><a href="http://www.htmlcommentbox.com">Comment Box</a> is loading comments...</div>
+        <link rel="stylesheet" type="text/css" href="https://www.htmlcommentbox.com/static/skins/bootstrap/twitter-bootstrap.css?v=0" />
+        <script type="text/javascript" id="hcb"> /*<!--*/ if(!window.hcb_user){hcb_user={};} (function(){var s=document.createElement("script"), l=hcb_user.PAGE || (""+window.location).replace(/'/g,"%27"), h="https://www.htmlcommentbox.com";s.setAttribute("type","text/javascript");s.setAttribute("src", h+"/jread?page="+encodeURIComponent(l).replace("+","%2B")+"&mod=%241%24wq1rdBcg%24s.iwmvDuUJUevvraDre.z."+"&opts=16798&num=10&ts=1785275505711");if (typeof s!="undefined") document.getElementsByTagName("head")[0].appendChild(s);})(); /*-->*/ </script>
+        <!-- end www.htmlcommentbox.com -->
+
+    </div>
+</body>
+</html>
